@@ -1,17 +1,27 @@
 {
  "date": "2026-11-30",
- "updated_at": "2026-11-30T14:14:34+09:00",
+ "updated_at": "2026-11-30T15:51:00+09:00",
  "last_run": {
-  "at": "2026-11-30T14:14:34+09:00",
+  "at": "2026-11-30T15:51:00+09:00",
   "scanned": {
-   "2026-11-30": 151
+   "2026-11-30": 263
   },
-  "matched": 12,
-  "new": 6,
+  "matched": 21,
+  "new": 9,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-11-30T15:51:00+09:00",
+   "scanned": {
+    "2026-11-30": 263
+   },
+   "matched": 21,
+   "new": 9,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-11-30T14:14:34+09:00",
    "scanned": {
@@ -292,19 +302,144 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-11-29T06:20:00+09:00",
-   "scanned": {
-    "2026-11-29": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261130000702",
+   "date": "2026-11-30",
+   "time": "15:49",
+   "market_label": "유가증권",
+   "company_code": "27245",
+   "company": "진에어",
+   "title": "[정정]주주총회소집결의",
+   "submitter": "진에어",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000702",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주주총회소집결의",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000674",
+   "date": "2026-11-30",
+   "time": "15:44",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000674",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000672",
+   "date": "2026-11-30",
+   "time": "15:40",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000672",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000704",
+   "date": "2026-11-30",
+   "time": "15:37",
+   "market_label": "유가증권",
+   "company_code": "03264",
+   "company": "LG유플러스",
+   "title": "중대재해 발생",
+   "submitter": "LG유플러스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000704",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "중대재해 발생",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000662",
+   "date": "2026-11-30",
+   "time": "15:36",
+   "market_label": "유가증권",
+   "company_code": "03572",
+   "company": "카카오",
+   "title": "주식 소각 결정",
+   "submitter": "카카오",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000662",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식 소각 결정",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000659",
+   "date": "2026-11-30",
+   "time": "15:34",
+   "market_label": "유가증권",
+   "company_code": "03572",
+   "company": "카카오",
+   "title": "자기주식 처분 결정",
+   "submitter": "카카오",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000659",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000635",
+   "date": "2026-11-30",
+   "time": "15:27",
+   "market_label": "유가증권",
+   "company_code": "00684",
+   "company": "AK홀딩스",
+   "title": "[정정]신규시설투자등(자회사의 주요경영사항)",
+   "submitter": "AK홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000635",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000566",
+   "date": "2026-11-30",
+   "time": "14:39",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000566",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
+  {
+   "acptno": "20261130000511",
+   "date": "2026-11-30",
+   "time": "14:15",
+   "market_label": "유가증권",
+   "company_code": "47515",
+   "company": "SK이터닉스",
+   "title": "[정정]투자판단 관련 주요경영사항",
+   "submitter": "SK이터닉스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130000511",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-11-30T15:51:00+09:00"
+  },
   {
    "acptno": "20261130000489",
    "date": "2026-11-30",
