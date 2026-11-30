@@ -1,15 +1,27 @@
 {
  "date": "2026-11-30",
- "updated_at": "2026-11-30T17:42:46+09:00",
+ "updated_at": "2026-11-30T20:37:53+09:00",
  "last_run": {
-  "at": "2026-11-30T19:19:25+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-11-30 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-11-30T20:37:53+09:00",
+  "scanned": {
+   "2026-11-30": 699
+  },
+  "matched": 43,
+  "new": 1,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-11-30T20:37:53+09:00",
+   "scanned": {
+    "2026-11-30": 699
+   },
+   "matched": 43,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-11-30T19:19:25+09:00",
    "scanned": {},
@@ -288,19 +300,24 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-11-29 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-11-29T09:15:17+09:00",
-   "scanned": {
-    "2026-11-29": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261130001254",
+   "date": "2026-11-30",
+   "time": "18:14",
+   "market_label": "유가증권",
+   "company_code": "03483",
+   "company": "한국토지신탁",
+   "title": "[정정]타법인주식및출자증권취득결정",
+   "submitter": "한국토지신탁",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261130001254",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-11-30T20:37:53+09:00"
+  },
   {
    "acptno": "20261130001089",
    "date": "2026-11-30",
