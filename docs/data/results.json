@@ -1,15 +1,27 @@
 {
  "date": "2026-12-01",
- "updated_at": "2026-12-01T14:44:51+09:00",
+ "updated_at": "2026-12-01T22:09:56+09:00",
  "last_run": {
-  "at": "2026-12-01T20:01:48+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-01 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-01T22:09:56+09:00",
+  "scanned": {
+   "2026-12-01": 505
+  },
+  "matched": 14,
+  "new": 11,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-01T22:09:56+09:00",
+   "scanned": {
+    "2026-12-01": 505
+   },
+   "matched": 14,
+   "new": 11,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-01T20:01:48+09:00",
    "scanned": {},
@@ -291,19 +303,174 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-11-30T03:46:38+09:00",
-   "scanned": {
-    "2026-11-30": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261201000899",
+   "date": "2026-12-01",
+   "time": "18:33",
+   "market_label": "유가증권",
+   "company_code": "06697",
+   "company": "엘앤에프",
+   "title": "전환사채권발행결정",
+   "submitter": "엘앤에프",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000899",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "전환사채권발행결정",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000887",
+   "date": "2026-12-01",
+   "time": "18:22",
+   "market_label": "유가증권",
+   "company_code": "06697",
+   "company": "엘앤에프",
+   "title": "자기 교환사채 만기전 취득 결정",
+   "submitter": "엘앤에프",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000887",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기 교환사채 만기전 취득 결정",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000674",
+   "date": "2026-12-01",
+   "time": "16:38",
+   "market_label": "유가증권",
+   "company_code": "00066",
+   "company": "SK하이닉스",
+   "title": "조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+   "submitter": "에스케이하이닉스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000674",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000658",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "market_label": "유가증권",
+   "company_code": "00174",
+   "company": "SK네트웍스",
+   "title": "신규시설투자등",
+   "submitter": "SK네트웍스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000658",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000626",
+   "date": "2026-12-01",
+   "time": "16:24",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000626",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000598",
+   "date": "2026-12-01",
+   "time": "16:07",
+   "market_label": "유가증권",
+   "company_code": "00538",
+   "company": "현대자동차",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "현대자동차",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000598",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000588",
+   "date": "2026-12-01",
+   "time": "16:02",
+   "market_label": "유가증권",
+   "company_code": "00027",
+   "company": "기아",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "기아",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000588",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000579",
+   "date": "2026-12-01",
+   "time": "16:02",
+   "market_label": "유가증권",
+   "company_code": "13066",
+   "company": "한전산업",
+   "title": "횡령ㆍ배임사실확인",
+   "submitter": "한전산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000579",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "횡령ㆍ배임사실확인",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000562",
+   "date": "2026-12-01",
+   "time": "15:57",
+   "market_label": "유가증권",
+   "company_code": "00120",
+   "company": "유진증권",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "유진투자증권",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000562",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000509",
+   "date": "2026-12-01",
+   "time": "15:55",
+   "market_label": "유가증권",
+   "company_code": "00120",
+   "company": "유진증권",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "유진투자증권",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000509",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
+  {
+   "acptno": "20261201000483",
+   "date": "2026-12-01",
+   "time": "15:13",
+   "market_label": "유가증권",
+   "company_code": "13731",
+   "company": "에스디바이오센서",
+   "title": "소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "submitter": "에스디바이오센서",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261201000483",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "first_seen": "2026-12-01T22:09:56+09:00"
+  },
   {
    "acptno": "20261201000329",
    "date": "2026-12-01",
