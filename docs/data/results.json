@@ -1,15 +1,27 @@
 {
  "date": "2026-12-02",
- "updated_at": "2026-12-02T10:52:39+09:00",
+ "updated_at": "2026-12-02T15:41:40+09:00",
  "last_run": {
-  "at": "2026-12-02T13:14:28+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-02 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-02T15:41:40+09:00",
+  "scanned": {
+   "2026-12-02": 207
+  },
+  "matched": 7,
+  "new": 7,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-02T15:41:40+09:00",
+   "scanned": {
+    "2026-12-02": 207
+   },
+   "matched": 7,
+   "new": 7,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-02T13:14:28+09:00",
    "scanned": {},
@@ -290,17 +302,113 @@
    "new": 6,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-11-30T12:39:06+09:00",
-   "scanned": {
-    "2026-11-30": 91
-   },
-   "matched": 6,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261202000334",
+   "date": "2026-12-02",
+   "time": "15:30",
+   "market_label": "유가증권",
+   "company_code": "11409",
+   "company": "GKL",
+   "title": "주주총회소집결의",
+   "submitter": "그랜드코리아레저",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000334",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주주총회소집결의",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000313",
+   "date": "2026-12-02",
+   "time": "15:05",
+   "market_label": "유가증권",
+   "company_code": "11409",
+   "company": "GKL",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "그랜드코리아레저",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000313",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000268",
+   "date": "2026-12-02",
+   "time": "14:38",
+   "market_label": "유가증권",
+   "company_code": "06098",
+   "company": "HL홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에이치엘홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000268",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000215",
+   "date": "2026-12-02",
+   "time": "13:50",
+   "market_label": "유가증권",
+   "company_code": "01006",
+   "company": "OCI홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "오씨아이홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000215",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000206",
+   "date": "2026-12-02",
+   "time": "13:45",
+   "market_label": "유가증권",
+   "company_code": "01006",
+   "company": "OCI홀딩스",
+   "title": "[정정]투자판단 관련 주요경영사항(자회사의 주요경영사항)",
+   "submitter": "오씨아이홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000206",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000197",
+   "date": "2026-12-02",
+   "time": "13:45",
+   "market_label": "유가증권",
+   "company_code": "45604",
+   "company": "OCI",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "OCI",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000197",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  },
+  {
+   "acptno": "20261202000195",
+   "date": "2026-12-02",
+   "time": "13:41",
+   "market_label": "유가증권",
+   "company_code": "45604",
+   "company": "OCI",
+   "title": "[정정]투자판단 관련 주요경영사항",
+   "submitter": "OCI",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261202000195",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-02T15:41:40+09:00"
+  }
+ ]
 }
