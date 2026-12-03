@@ -1,17 +1,27 @@
 {
  "date": "2026-12-03",
- "updated_at": "2026-12-03T07:20:36+09:00",
+ "updated_at": "2026-12-03T09:28:51+09:00",
  "last_run": {
-  "at": "2026-12-03T07:20:36+09:00",
+  "at": "2026-12-03T09:28:51+09:00",
   "scanned": {
-   "2026-12-03": 0
+   "2026-12-03": 19
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 2,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-03T09:28:51+09:00",
+   "scanned": {
+    "2026-12-03": 19
+   },
+   "matched": 2,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-03T07:20:36+09:00",
    "scanned": {
@@ -291,18 +301,38 @@
    "new": 43,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-01T00:59:47+09:00",
-   "scanned": {
-    "2026-11-30": 699,
-    "2026-12-01": 0
-   },
-   "matched": 43,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261203000125",
+   "date": "2026-12-03",
+   "time": "09:25",
+   "market_label": "유가증권",
+   "company_code": "27221",
+   "company": "한화시스템",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "한화시스템",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000125",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-03T09:28:51+09:00"
+  },
+  {
+   "acptno": "20261203000095",
+   "date": "2026-12-03",
+   "time": "08:52",
+   "market_label": "유가증권",
+   "company_code": "33626",
+   "company": "두산퓨얼셀",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "두산퓨얼셀",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000095",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-03T09:28:51+09:00"
+  }
+ ]
 }
