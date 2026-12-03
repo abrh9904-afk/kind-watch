@@ -1,17 +1,27 @@
 {
  "date": "2026-12-03",
- "updated_at": "2026-12-03T14:10:37+09:00",
+ "updated_at": "2026-12-03T16:48:51+09:00",
  "last_run": {
-  "at": "2026-12-03T14:10:37+09:00",
+  "at": "2026-12-03T16:48:51+09:00",
   "scanned": {
-   "2026-12-03": 147
+   "2026-12-03": 342
   },
-  "matched": 5,
-  "new": 0,
+  "matched": 10,
+  "new": 5,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-03T16:48:51+09:00",
+   "scanned": {
+    "2026-12-03": 342
+   },
+   "matched": 10,
+   "new": 5,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-03T14:10:37+09:00",
    "scanned": {
@@ -290,19 +300,84 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-01T04:02:02+09:00",
-   "scanned": {
-    "2026-12-01": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261203000549",
+   "date": "2026-12-03",
+   "time": "16:35",
+   "market_label": "유가증권",
+   "company_code": "24156",
+   "company": "두산밥캣",
+   "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+   "submitter": "두산밥캣",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000549",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-03T16:48:51+09:00"
+  },
+  {
+   "acptno": "20261203000545",
+   "date": "2026-12-03",
+   "time": "16:31",
+   "market_label": "유가증권",
+   "company_code": "00202",
+   "company": "코오롱",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "코오롱",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000545",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-03T16:48:51+09:00"
+  },
+  {
+   "acptno": "20261203000490",
+   "date": "2026-12-03",
+   "time": "16:13",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000490",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-03T16:48:51+09:00"
+  },
+  {
+   "acptno": "20261203000468",
+   "date": "2026-12-03",
+   "time": "15:55",
+   "market_label": "유가증권",
+   "company_code": "00954",
+   "company": "HD한국조선해양",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에이치디한국조선해양",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000468",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-03T16:48:51+09:00"
+  },
+  {
+   "acptno": "20261203000424",
+   "date": "2026-12-03",
+   "time": "15:47",
+   "market_label": "유가증권",
+   "company_code": "46085",
+   "company": "동국씨엠",
+   "title": "타인에대한채무보증결정",
+   "submitter": "동국씨엠",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000424",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-03T16:48:51+09:00"
+  },
   {
    "acptno": "20261203000227",
    "date": "2026-12-03",
