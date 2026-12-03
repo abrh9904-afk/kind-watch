@@ -1,17 +1,27 @@
 {
  "date": "2026-12-03",
- "updated_at": "2026-12-03T16:48:51+09:00",
+ "updated_at": "2026-12-03T19:41:12+09:00",
  "last_run": {
-  "at": "2026-12-03T16:48:51+09:00",
+  "at": "2026-12-03T19:41:12+09:00",
   "scanned": {
-   "2026-12-03": 342
+   "2026-12-03": 455
   },
-  "matched": 10,
-  "new": 5,
+  "matched": 12,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-03T19:41:12+09:00",
+   "scanned": {
+    "2026-12-03": 455
+   },
+   "matched": 12,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-03T16:48:51+09:00",
    "scanned": {
@@ -290,19 +300,39 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-01T05:02:13+09:00",
-   "scanned": {
-    "2026-12-01": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261203000763",
+   "date": "2026-12-03",
+   "time": "17:38",
+   "market_label": "유가증권",
+   "company_code": "00941",
+   "company": "태영건설",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "태영건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000763",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-03T19:41:12+09:00"
+  },
+  {
+   "acptno": "20261203000641",
+   "date": "2026-12-03",
+   "time": "16:55",
+   "market_label": "유가증권",
+   "company_code": "12389",
+   "company": "한국자산신탁",
+   "title": "[정정]소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "submitter": "한국자산신탁",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261203000641",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "first_seen": "2026-12-03T19:41:12+09:00"
+  },
   {
    "acptno": "20261203000549",
    "date": "2026-12-03",
