@@ -1,17 +1,27 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T14:08:11+09:00",
+ "updated_at": "2026-12-04T15:31:25+09:00",
  "last_run": {
-  "at": "2026-12-04T14:08:11+09:00",
+  "at": "2026-12-04T15:31:25+09:00",
   "scanned": {
-   "2026-12-04": 144
+   "2026-12-04": 240
   },
-  "matched": 7,
-  "new": 2,
+  "matched": 10,
+  "new": 3,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-04T15:31:25+09:00",
+   "scanned": {
+    "2026-12-04": 240
+   },
+   "matched": 10,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-04T14:08:11+09:00",
    "scanned": {
@@ -295,19 +305,54 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-01T22:09:56+09:00",
-   "scanned": {
-    "2026-12-01": 505
-   },
-   "matched": 14,
-   "new": 11,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261204000397",
+   "date": "2026-12-04",
+   "time": "14:55",
+   "market_label": "유가증권",
+   "company_code": "00064",
+   "company": "동아제약",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "동아제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000397",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T15:31:25+09:00"
+  },
+  {
+   "acptno": "20261204000331",
+   "date": "2026-12-04",
+   "time": "14:15",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000331",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T15:31:25+09:00"
+  },
+  {
+   "acptno": "20261204000323",
+   "date": "2026-12-04",
+   "time": "14:09",
+   "market_label": "유가증권",
+   "company_code": "37550",
+   "company": "DL이앤씨",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "디엘이앤씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000323",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T15:31:25+09:00"
+  },
   {
    "acptno": "20261204000319",
    "date": "2026-12-04",
