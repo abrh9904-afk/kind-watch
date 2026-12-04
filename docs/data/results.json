@@ -1,17 +1,27 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T12:55:22+09:00",
+ "updated_at": "2026-12-04T14:08:11+09:00",
  "last_run": {
-  "at": "2026-12-04T12:55:22+09:00",
+  "at": "2026-12-04T14:08:11+09:00",
   "scanned": {
-   "2026-12-04": 94
+   "2026-12-04": 144
   },
-  "matched": 5,
-  "new": 0,
+  "matched": 7,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-04T14:08:11+09:00",
+   "scanned": {
+    "2026-12-04": 144
+   },
+   "matched": 7,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-04T12:55:22+09:00",
    "scanned": {
@@ -295,17 +305,39 @@
    "new": 11,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-01T20:01:48+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-01 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261204000319",
+   "date": "2026-12-04",
+   "time": "14:07",
+   "market_label": "유가증권",
+   "company_code": "03657",
+   "company": "NC",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "엔씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000319",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T14:08:11+09:00"
+  },
+  {
+   "acptno": "20261204000252",
+   "date": "2026-12-04",
+   "time": "13:36",
+   "market_label": "유가증권",
+   "company_code": "00072",
+   "company": "현대건설",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "현대건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000252",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T14:08:11+09:00"
+  },
   {
    "acptno": "20261204000112",
    "date": "2026-12-04",
