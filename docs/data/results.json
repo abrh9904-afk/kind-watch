@@ -1,17 +1,27 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T16:58:15+09:00",
+ "updated_at": "2026-12-04T18:04:14+09:00",
  "last_run": {
-  "at": "2026-12-04T16:58:15+09:00",
+  "at": "2026-12-04T18:04:14+09:00",
   "scanned": {
-   "2026-12-04": 443
+   "2026-12-04": 524
   },
-  "matched": 14,
-  "new": 4,
+  "matched": 15,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-04T18:04:14+09:00",
+   "scanned": {
+    "2026-12-04": 524
+   },
+   "matched": 15,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-04T16:58:15+09:00",
    "scanned": {
@@ -294,19 +304,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-02T02:53:04+09:00",
-   "scanned": {
-    "2026-12-02": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261204000856",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "market_label": "유가증권",
+   "company_code": "10556",
+   "company": "KB금융",
+   "title": "상각형 조건부자본증권 발행결정",
+   "submitter": "KB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000856",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "상각형 조건부자본증권 발행결정",
+   "first_seen": "2026-12-04T18:04:14+09:00"
+  },
   {
    "acptno": "20261204000719",
    "date": "2026-12-04",
