@@ -1,17 +1,27 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T15:31:25+09:00",
+ "updated_at": "2026-12-04T16:58:15+09:00",
  "last_run": {
-  "at": "2026-12-04T15:31:25+09:00",
+  "at": "2026-12-04T16:58:15+09:00",
   "scanned": {
-   "2026-12-04": 240
+   "2026-12-04": 443
   },
-  "matched": 10,
-  "new": 3,
+  "matched": 14,
+  "new": 4,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-04T16:58:15+09:00",
+   "scanned": {
+    "2026-12-04": 443
+   },
+   "matched": 14,
+   "new": 4,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-04T15:31:25+09:00",
    "scanned": {
@@ -294,20 +304,69 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-02T00:42:54+09:00",
-   "scanned": {
-    "2026-12-01": 505,
-    "2026-12-02": 0
-   },
-   "matched": 14,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261204000719",
+   "date": "2026-12-04",
+   "time": "16:56",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000719",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T16:58:15+09:00"
+  },
+  {
+   "acptno": "20261204000693",
+   "date": "2026-12-04",
+   "time": "16:54",
+   "market_label": "유가증권",
+   "company_code": "00612",
+   "company": "SK디스커버리",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에스케이디스커버리",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000693",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T16:58:15+09:00"
+  },
+  {
+   "acptno": "20261204000711",
+   "date": "2026-12-04",
+   "time": "16:45",
+   "market_label": "유가증권",
+   "company_code": "01012",
+   "company": "엘에스일렉트릭",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "엘에스일렉트릭",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000711",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-04T16:58:15+09:00"
+  },
+  {
+   "acptno": "20261204000643",
+   "date": "2026-12-04",
+   "time": "16:28",
+   "market_label": "유가증권",
+   "company_code": "01012",
+   "company": "엘에스일렉트릭",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "엘에스일렉트릭",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261204000643",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-04T16:58:15+09:00"
+  },
   {
    "acptno": "20261204000397",
    "date": "2026-12-04",
