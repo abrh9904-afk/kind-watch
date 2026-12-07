@@ -1,17 +1,27 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T15:09:30+09:00",
+ "updated_at": "2026-12-07T17:14:57+09:00",
  "last_run": {
-  "at": "2026-12-07T15:09:30+09:00",
+  "at": "2026-12-07T17:14:57+09:00",
   "scanned": {
-   "2026-12-07": 164
+   "2026-12-07": 382
   },
-  "matched": 11,
-  "new": 6,
+  "matched": 14,
+  "new": 3,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-07T17:14:57+09:00",
+   "scanned": {
+    "2026-12-07": 382
+   },
+   "matched": 14,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-07T15:09:30+09:00",
    "scanned": {
@@ -298,19 +308,54 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-06T07:43:28+09:00",
-   "scanned": {
-    "2026-12-06": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261207000697",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "market_label": "유가증권",
+   "company_code": "13066",
+   "company": "한전산업",
+   "title": "주주총회소집결의",
+   "submitter": "한전산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000697",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주주총회소집결의",
+   "first_seen": "2026-12-07T17:14:57+09:00"
+  },
+  {
+   "acptno": "20261207000681",
+   "date": "2026-12-07",
+   "time": "16:59",
+   "market_label": "유가증권",
+   "company_code": "25127",
+   "company": "넷마블",
+   "title": "[정정]타법인주식및출자증권취득결정",
+   "submitter": "넷마블",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000681",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-07T17:14:57+09:00"
+  },
+  {
+   "acptno": "20261207000690",
+   "date": "2026-12-07",
+   "time": "16:46",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000690",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "first_seen": "2026-12-07T17:14:57+09:00"
+  },
   {
    "acptno": "20261207000468",
    "date": "2026-12-07",
