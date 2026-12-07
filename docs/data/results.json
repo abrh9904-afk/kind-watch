@@ -1,17 +1,27 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T08:41:50+09:00",
+ "updated_at": "2026-12-07T10:02:08+09:00",
  "last_run": {
-  "at": "2026-12-07T08:41:50+09:00",
+  "at": "2026-12-07T10:02:08+09:00",
   "scanned": {
-   "2026-12-07": 2
+   "2026-12-07": 18
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 2,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-07T10:02:08+09:00",
+   "scanned": {
+    "2026-12-07": 18
+   },
+   "matched": 2,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-07T08:41:50+09:00",
    "scanned": {
@@ -296,15 +306,38 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-06T02:45:19+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-06 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261207000237",
+   "date": "2026-12-07",
+   "time": "09:50",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "자기주식취득 신탁계약 체결 결정",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000237",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식취득 신탁계약 체결 결정",
+   "first_seen": "2026-12-07T10:02:08+09:00"
+  },
+  {
+   "acptno": "20261207000227",
+   "date": "2026-12-07",
+   "time": "09:29",
+   "market_label": "유가증권",
+   "company_code": "03653",
+   "company": "SNT홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "SNT홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000227",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T10:02:08+09:00"
+  }
+ ]
 }
