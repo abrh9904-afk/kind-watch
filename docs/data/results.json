@@ -1,17 +1,27 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T13:49:50+09:00",
+ "updated_at": "2026-12-07T15:09:30+09:00",
  "last_run": {
-  "at": "2026-12-07T13:49:50+09:00",
+  "at": "2026-12-07T15:09:30+09:00",
   "scanned": {
-   "2026-12-07": 93
+   "2026-12-07": 164
   },
-  "matched": 5,
-  "new": 0,
+  "matched": 11,
+  "new": 6,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-07T15:09:30+09:00",
+   "scanned": {
+    "2026-12-07": 164
+   },
+   "matched": 11,
+   "new": 6,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-07T13:49:50+09:00",
    "scanned": {
@@ -298,19 +308,99 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-06T06:44:52+09:00",
-   "scanned": {
-    "2026-12-06": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261207000468",
+   "date": "2026-12-07",
+   "time": "15:00",
+   "market_label": "유가증권",
+   "company_code": "01576",
+   "company": "한국전력공사",
+   "title": "임시주주총회 결과",
+   "submitter": "한국전력공사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000468",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "임시주주총회 결과",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
+  {
+   "acptno": "20261207000446",
+   "date": "2026-12-07",
+   "time": "14:49",
+   "market_label": "유가증권",
+   "company_code": "03646",
+   "company": "한국가스공사",
+   "title": "타인에대한채무보증결정",
+   "submitter": "한국가스공사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000446",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
+  {
+   "acptno": "20261207000436",
+   "date": "2026-12-07",
+   "time": "14:39",
+   "market_label": "유가증권",
+   "company_code": "03525",
+   "company": "강원랜드",
+   "title": "임시주주총회 결과",
+   "submitter": "강원랜드",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000436",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "임시주주총회 결과",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
+  {
+   "acptno": "20261207000415",
+   "date": "2026-12-07",
+   "time": "14:20",
+   "market_label": "유가증권",
+   "company_code": "00636",
+   "company": "GS건설",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "지에스건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000415",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
+  {
+   "acptno": "20261207000403",
+   "date": "2026-12-07",
+   "time": "14:05",
+   "market_label": "유가증권",
+   "company_code": "00202",
+   "company": "코오롱",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "코오롱",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000403",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
+  {
+   "acptno": "20261207000379",
+   "date": "2026-12-07",
+   "time": "14:00",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000379",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T15:09:30+09:00"
+  },
   {
    "acptno": "20261207000318",
    "date": "2026-12-07",
