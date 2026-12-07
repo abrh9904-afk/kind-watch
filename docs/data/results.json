@@ -1,17 +1,27 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T17:14:57+09:00",
+ "updated_at": "2026-12-07T18:52:50+09:00",
  "last_run": {
-  "at": "2026-12-07T17:14:57+09:00",
+  "at": "2026-12-07T18:52:50+09:00",
   "scanned": {
-   "2026-12-07": 382
+   "2026-12-07": 465
   },
-  "matched": 14,
-  "new": 3,
+  "matched": 19,
+  "new": 5,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-07T18:52:50+09:00",
+   "scanned": {
+    "2026-12-07": 465
+   },
+   "matched": 19,
+   "new": 5,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-07T17:14:57+09:00",
    "scanned": {
@@ -298,19 +308,84 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-06T08:41:27+09:00",
-   "scanned": {
-    "2026-12-06": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261207000914",
+   "date": "2026-12-07",
+   "time": "17:54",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000914",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T18:52:50+09:00"
+  },
+  {
+   "acptno": "20261207000886",
+   "date": "2026-12-07",
+   "time": "17:32",
+   "market_label": "유가증권",
+   "company_code": "00941",
+   "company": "태영건설",
+   "title": "중대재해 발생",
+   "submitter": "태영건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000886",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "중대재해 발생",
+   "first_seen": "2026-12-07T18:52:50+09:00"
+  },
+  {
+   "acptno": "20261207000879",
+   "date": "2026-12-07",
+   "time": "17:24",
+   "market_label": "유가증권",
+   "company_code": "01263",
+   "company": "HDC",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에이치디씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000879",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T18:52:50+09:00"
+  },
+  {
+   "acptno": "20261207000852",
+   "date": "2026-12-07",
+   "time": "17:24",
+   "market_label": "유가증권",
+   "company_code": "00072",
+   "company": "현대건설",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "현대건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000852",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T18:52:50+09:00"
+  },
+  {
+   "acptno": "20261207000804",
+   "date": "2026-12-07",
+   "time": "17:23",
+   "market_label": "유가증권",
+   "company_code": "29487",
+   "company": "IPARK현대산업개발",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "아이파크현대산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261207000804",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-07T18:52:50+09:00"
+  },
   {
    "acptno": "20261207000697",
    "date": "2026-12-07",
