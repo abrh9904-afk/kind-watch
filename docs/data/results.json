@@ -1,17 +1,27 @@
 {
  "date": "2026-12-08",
- "updated_at": "2026-12-08T12:59:03+09:00",
+ "updated_at": "2026-12-08T14:03:43+09:00",
  "last_run": {
-  "at": "2026-12-08T12:59:03+09:00",
+  "at": "2026-12-08T14:03:43+09:00",
   "scanned": {
-   "2026-12-08": 92
+   "2026-12-08": 139
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 1,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-08T14:03:43+09:00",
+   "scanned": {
+    "2026-12-08": 139
+   },
+   "matched": 1,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-08T12:59:03+09:00",
    "scanned": {
@@ -298,17 +308,23 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-07T02:43:26+09:00",
-   "scanned": {
-    "2026-12-07": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261208000265",
+   "date": "2026-12-08",
+   "time": "13:49",
+   "market_label": "유가증권",
+   "company_code": "03572",
+   "company": "카카오",
+   "title": "[정정]회사합병 결정",
+   "submitter": "카카오",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000265",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "회사합병 결정",
+   "first_seen": "2026-12-08T14:03:43+09:00"
+  }
+ ]
 }
