@@ -1,17 +1,27 @@
 {
  "date": "2026-12-09",
- "updated_at": "2026-12-09T11:41:31+09:00",
+ "updated_at": "2026-12-09T13:26:44+09:00",
  "last_run": {
-  "at": "2026-12-09T11:41:31+09:00",
+  "at": "2026-12-09T13:26:44+09:00",
   "scanned": {
-   "2026-12-09": 89
+   "2026-12-09": 113
   },
-  "matched": 5,
-  "new": 3,
+  "matched": 6,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-09T13:26:44+09:00",
+   "scanned": {
+    "2026-12-09": 113
+   },
+   "matched": 6,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-09T11:41:31+09:00",
    "scanned": {
@@ -296,19 +306,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-08T02:59:48+09:00",
-   "scanned": {
-    "2026-12-08": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261209000219",
+   "date": "2026-12-09",
+   "time": "12:59",
+   "market_label": "유가증권",
+   "company_code": "00498",
+   "company": "성신양회",
+   "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "submitter": "성신양회",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000219",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "first_seen": "2026-12-09T13:26:44+09:00"
+  },
   {
    "acptno": "20261209000163",
    "date": "2026-12-09",
