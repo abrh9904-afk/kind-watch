@@ -1,17 +1,27 @@
 {
  "date": "2026-12-09",
- "updated_at": "2026-12-09T15:09:17+09:00",
+ "updated_at": "2026-12-09T17:34:12+09:00",
  "last_run": {
-  "at": "2026-12-09T15:09:17+09:00",
+  "at": "2026-12-09T17:34:12+09:00",
   "scanned": {
-   "2026-12-09": 192
+   "2026-12-09": 438
   },
-  "matched": 6,
-  "new": 0,
+  "matched": 18,
+  "new": 12,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-09T17:34:12+09:00",
+   "scanned": {
+    "2026-12-09": 438
+   },
+   "matched": 18,
+   "new": 12,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-09T15:09:17+09:00",
    "scanned": {
@@ -296,19 +306,189 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-08T05:33:21+09:00",
-   "scanned": {
-    "2026-12-08": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261209000676",
+   "date": "2026-12-09",
+   "time": "17:26",
+   "market_label": "유가증권",
+   "company_code": "00309",
+   "company": "대웅",
+   "title": "해산사유발생(자회사의 주요경영사항)",
+   "submitter": "대웅",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000676",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "해산사유발생",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000655",
+   "date": "2026-12-09",
+   "time": "17:25",
+   "market_label": "유가증권",
+   "company_code": "00628",
+   "company": "녹십자",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "녹십자",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000655",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000562",
+   "date": "2026-12-09",
+   "time": "16:36",
+   "market_label": "유가증권",
+   "company_code": "06435",
+   "company": "현대로템",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "현대로템",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000562",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000559",
+   "date": "2026-12-09",
+   "time": "16:28",
+   "market_label": "유가증권",
+   "company_code": "00202",
+   "company": "코오롱",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "코오롱",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000559",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000511",
+   "date": "2026-12-09",
+   "time": "16:27",
+   "market_label": "유가증권",
+   "company_code": "00417",
+   "company": "신세계",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "신세계",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000511",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000554",
+   "date": "2026-12-09",
+   "time": "16:26",
+   "market_label": "유가증권",
+   "company_code": "01688",
+   "company": "웅진",
+   "title": "조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "submitter": "웅진",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000554",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000531",
+   "date": "2026-12-09",
+   "time": "16:24",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000531",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000525",
+   "date": "2026-12-09",
+   "time": "16:20",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000525",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000481",
+   "date": "2026-12-09",
+   "time": "16:14",
+   "market_label": "유가증권",
+   "company_code": "37550",
+   "company": "DL이앤씨",
+   "title": "타인에대한채무보증결정",
+   "submitter": "디엘이앤씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000481",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000470",
+   "date": "2026-12-09",
+   "time": "16:01",
+   "market_label": "유가증권",
+   "company_code": "00612",
+   "company": "SK디스커버리",
+   "title": "자기주식취득 신탁계약 체결 결정(자회사의 주요경영사항)",
+   "submitter": "에스케이디스커버리",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000470",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식취득 신탁계약 체결 결정",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000443",
+   "date": "2026-12-09",
+   "time": "15:58",
+   "market_label": "유가증권",
+   "company_code": "28513",
+   "company": "SK케미칼",
+   "title": "자기주식취득 신탁계약 체결 결정",
+   "submitter": "에스케이케미칼",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000443",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식취득 신탁계약 체결 결정",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
+  {
+   "acptno": "20261209000391",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "market_label": "유가증권",
+   "company_code": "28513",
+   "company": "SK케미칼",
+   "title": "수시공시의무관련사항(공정공시)",
+   "submitter": "에스케이케미칼",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000391",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "수시공시의무관련사항(공정공시)",
+   "first_seen": "2026-12-09T17:34:12+09:00"
+  },
   {
    "acptno": "20261209000219",
    "date": "2026-12-09",
