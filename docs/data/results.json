@@ -1,17 +1,27 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10T17:45:32+09:00",
+ "updated_at": "2026-12-10T19:44:08+09:00",
  "last_run": {
-  "at": "2026-12-10T17:45:32+09:00",
+  "at": "2026-12-10T19:44:08+09:00",
   "scanned": {
-   "2026-12-10": 599
+   "2026-12-10": 632
   },
-  "matched": 30,
-  "new": 19,
+  "matched": 36,
+  "new": 6,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-10T19:44:08+09:00",
+   "scanned": {
+    "2026-12-10": 632
+   },
+   "matched": 36,
+   "new": 6,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-10T17:45:32+09:00",
    "scanned": {
@@ -289,19 +299,99 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-08T22:13:36+09:00",
-   "scanned": {
-    "2026-12-08": 493
-   },
-   "matched": 10,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261210001004",
+   "date": "2026-12-10",
+   "time": "18:02",
+   "market_label": "유가증권",
+   "company_code": "13731",
+   "company": "에스디바이오센서",
+   "title": "소송등의판결ㆍ결정(일정금액 이상의 청구)",
+   "submitter": "에스디바이오센서",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210001004",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "소송등의판결ㆍ결정(일정금액 이상의 청구)",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
+  {
+   "acptno": "20261210001005",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "market_label": "유가증권",
+   "company_code": "40234",
+   "company": "SK스퀘어",
+   "title": "자기주식 처분 결정(자회사의 주요경영사항)",
+   "submitter": "에스케이스퀘어",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210001005",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
+  {
+   "acptno": "20261210000995",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000995",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
+  {
+   "acptno": "20261210000980",
+   "date": "2026-12-10",
+   "time": "17:58",
+   "market_label": "유가증권",
+   "company_code": "00983",
+   "company": "한화솔루션",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "한화솔루션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000980",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
+  {
+   "acptno": "20261210001007",
+   "date": "2026-12-10",
+   "time": "17:56",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210001007",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
+  {
+   "acptno": "20261210000992",
+   "date": "2026-12-10",
+   "time": "17:56",
+   "market_label": "유가증권",
+   "company_code": "00066",
+   "company": "SK하이닉스",
+   "title": "자기주식 처분 결정",
+   "submitter": "에스케이하이닉스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000992",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-10T19:44:08+09:00"
+  },
   {
    "acptno": "20261210000982",
    "date": "2026-12-10",
