@@ -1,15 +1,27 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10T08:08:49+09:00",
+ "updated_at": "2026-12-10T15:17:54+09:00",
  "last_run": {
-  "at": "2026-12-10T13:13:41+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-10 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-10T15:17:54+09:00",
+  "scanned": {
+   "2026-12-10": 296
+  },
+  "matched": 11,
+  "new": 11,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-10T15:17:54+09:00",
+   "scanned": {
+    "2026-12-10": 296
+   },
+   "matched": 11,
+   "new": 11,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-10T13:13:41+09:00",
    "scanned": {},
@@ -287,17 +299,173 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-08T20:01:37+09:00",
-   "scanned": {
-    "2026-12-08": 478
-   },
-   "matched": 10,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261210000504",
+   "date": "2026-12-10",
+   "time": "15:12",
+   "market_label": "유가증권",
+   "company_code": "33626",
+   "company": "두산퓨얼셀",
+   "title": "주식 소각 결정",
+   "submitter": "두산퓨얼셀",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000504",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식 소각 결정",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000380",
+   "date": "2026-12-10",
+   "time": "14:19",
+   "market_label": "유가증권",
+   "company_code": "13948",
+   "company": "이마트",
+   "title": "[정정]수시공시의무관련사항(공정공시)",
+   "submitter": "이마트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000380",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "수시공시의무관련사항(공정공시)",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000363",
+   "date": "2026-12-10",
+   "time": "14:02",
+   "market_label": "유가증권",
+   "company_code": "13948",
+   "company": "이마트",
+   "title": "[정정]기업가치 제고 계획(자율공시)",
+   "submitter": "이마트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000363",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "기업가치 제고 계획(자율공시)",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000347",
+   "date": "2026-12-10",
+   "time": "13:47",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000347",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000339",
+   "date": "2026-12-10",
+   "time": "13:40",
+   "market_label": "유가증권",
+   "company_code": "13948",
+   "company": "이마트",
+   "title": "자본으로 인정되는 채무증권 발행결정",
+   "submitter": "이마트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000339",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자본으로 인정되는 채무증권 발행결정",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000287",
+   "date": "2026-12-10",
+   "time": "13:35",
+   "market_label": "유가증권",
+   "company_code": "13948",
+   "company": "이마트",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "이마트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000287",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000264",
+   "date": "2026-12-10",
+   "time": "12:52",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000264",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000263",
+   "date": "2026-12-10",
+   "time": "12:52",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000263",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000165",
+   "date": "2026-12-10",
+   "time": "10:54",
+   "market_label": "유가증권",
+   "company_code": "27156",
+   "company": "오리온",
+   "title": "연결재무제표기준영업(잠정)실적(공정공시)",
+   "submitter": "오리온",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000165",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "연결재무제표기준영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000145",
+   "date": "2026-12-10",
+   "time": "10:27",
+   "market_label": "유가증권",
+   "company_code": "04266",
+   "company": "한화오션",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "한화오션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000145",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  },
+  {
+   "acptno": "20261210000127",
+   "date": "2026-12-10",
+   "time": "10:09",
+   "market_label": "유가증권",
+   "company_code": "03646",
+   "company": "한국가스공사",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "한국가스공사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000127",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-10T15:17:54+09:00"
+  }
+ ]
 }
