@@ -1,17 +1,27 @@
 {
  "date": "2026-12-11",
- "updated_at": "2026-12-11T12:14:12+09:00",
+ "updated_at": "2026-12-11T14:12:12+09:00",
  "last_run": {
-  "at": "2026-12-11T12:14:12+09:00",
+  "at": "2026-12-11T14:12:12+09:00",
   "scanned": {
-   "2026-12-11": 164
+   "2026-12-11": 259
   },
-  "matched": 2,
-  "new": 1,
+  "matched": 5,
+  "new": 3,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-11T14:12:12+09:00",
+   "scanned": {
+    "2026-12-11": 259
+   },
+   "matched": 5,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-11T12:14:12+09:00",
    "scanned": {
@@ -293,17 +303,54 @@
    "new": 3,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-09T10:14:52+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-09 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261211000489",
+   "date": "2026-12-11",
+   "time": "14:04",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261211000489",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-11T14:12:12+09:00"
+  },
+  {
+   "acptno": "20261211000479",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "타법인주식및출자증권처분결정(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261211000479",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권처분결정",
+   "first_seen": "2026-12-11T14:12:12+09:00"
+  },
+  {
+   "acptno": "20261211000379",
+   "date": "2026-12-11",
+   "time": "13:22",
+   "market_label": "유가증권",
+   "company_code": "03473",
+   "company": "SK",
+   "title": "자기주식 처분 결정",
+   "submitter": "SK",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261211000379",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-11T14:12:12+09:00"
+  },
   {
    "acptno": "20261211000300",
    "date": "2026-12-11",
