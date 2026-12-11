@@ -1,17 +1,27 @@
 {
  "date": "2026-12-11",
- "updated_at": "2026-12-11T10:26:36+09:00",
+ "updated_at": "2026-12-11T12:14:12+09:00",
  "last_run": {
-  "at": "2026-12-11T10:26:36+09:00",
+  "at": "2026-12-11T12:14:12+09:00",
   "scanned": {
-   "2026-12-11": 85
+   "2026-12-11": 164
   },
-  "matched": 1,
+  "matched": 2,
   "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-11T12:14:12+09:00",
+   "scanned": {
+    "2026-12-11": 164
+   },
+   "matched": 2,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-11T10:26:36+09:00",
    "scanned": {
@@ -291,17 +301,24 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-12-09 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-12-09T08:57:28+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-09 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261211000300",
+   "date": "2026-12-11",
+   "time": "10:59",
+   "market_label": "유가증권",
+   "company_code": "04270",
+   "company": "한미반도체",
+   "title": "자기주식취득 신탁계약 체결 결정",
+   "submitter": "한미반도체",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261211000300",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식취득 신탁계약 체결 결정",
+   "first_seen": "2026-12-11T12:14:12+09:00"
+  },
   {
    "acptno": "20261211000208",
    "date": "2026-12-11",
