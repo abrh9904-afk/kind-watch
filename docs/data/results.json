@@ -1,17 +1,27 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T06:33:33+09:00",
+ "updated_at": "2026-12-14T07:37:50+09:00",
  "last_run": {
-  "at": "2026-12-14T06:33:33+09:00",
+  "at": "2026-12-14T07:37:50+09:00",
   "scanned": {
-   "2026-12-14": 0
+   "2026-12-14": 6
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 1,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-14T07:37:50+09:00",
+   "scanned": {
+    "2026-12-14": 6
+   },
+   "matched": 1,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-14T06:33:33+09:00",
    "scanned": {
@@ -296,17 +306,23 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-12T15:04:35+09:00",
-   "scanned": {
-    "2026-12-12": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261214000004",
+   "date": "2026-12-14",
+   "time": "07:36",
+   "market_label": "유가증권",
+   "company_code": "00525",
+   "company": "녹십자홀딩스",
+   "title": "자기주식 처분 결정",
+   "submitter": "녹십자홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000004",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-14T07:37:50+09:00"
+  }
+ ]
 }
