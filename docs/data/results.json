@@ -1,17 +1,27 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T16:33:07+09:00",
+ "updated_at": "2026-12-14T18:58:49+09:00",
  "last_run": {
-  "at": "2026-12-14T16:33:07+09:00",
+  "at": "2026-12-14T18:58:49+09:00",
   "scanned": {
-   "2026-12-14": 616
+   "2026-12-14": 829
   },
-  "matched": 13,
-  "new": 5,
+  "matched": 20,
+  "new": 7,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-14T18:58:49+09:00",
+   "scanned": {
+    "2026-12-14": 829
+   },
+   "matched": 20,
+   "new": 7,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-14T16:33:07+09:00",
    "scanned": {
@@ -296,17 +306,114 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-12T23:45:34+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-12 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261214001066",
+   "date": "2026-12-14",
+   "time": "17:42",
+   "market_label": "유가증권",
+   "company_code": "13066",
+   "company": "한전산업",
+   "title": "[정정]단일판매ㆍ공급계약 체결(자율공시)",
+   "submitter": "한전산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214001066",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214001055",
+   "date": "2026-12-14",
+   "time": "17:33",
+   "market_label": "유가증권",
+   "company_code": "46086",
+   "company": "동국제강",
+   "title": "주주총회소집결의",
+   "submitter": "동국제강",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214001055",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주주총회소집결의",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214001097",
+   "date": "2026-12-14",
+   "time": "17:19",
+   "market_label": "유가증권",
+   "company_code": "00354",
+   "company": "대신증권",
+   "title": "자기주식 처분 결정",
+   "submitter": "대신증권",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214001097",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214001049",
+   "date": "2026-12-14",
+   "time": "17:17",
+   "market_label": "유가증권",
+   "company_code": "12389",
+   "company": "한국자산신탁",
+   "title": "[정정]소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "submitter": "한국자산신탁",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214001049",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214000998",
+   "date": "2026-12-14",
+   "time": "16:57",
+   "market_label": "유가증권",
+   "company_code": "29800",
+   "company": "효성화학",
+   "title": "타인에대한채무보증결정",
+   "submitter": "효성화학",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000998",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214000979",
+   "date": "2026-12-14",
+   "time": "16:56",
+   "market_label": "유가증권",
+   "company_code": "00354",
+   "company": "대신증권",
+   "title": "주식 소각 결정",
+   "submitter": "대신증권",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000979",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식 소각 결정",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
+  {
+   "acptno": "20261214000939",
+   "date": "2026-12-14",
+   "time": "16:46",
+   "market_label": "유가증권",
+   "company_code": "00941",
+   "company": "태영건설",
+   "title": "[정정]중대재해 발생",
+   "submitter": "태영건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000939",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "중대재해 발생",
+   "first_seen": "2026-12-14T18:58:49+09:00"
+  },
   {
    "acptno": "20261214000897",
    "date": "2026-12-14",
