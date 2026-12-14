@@ -1,17 +1,27 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T14:22:59+09:00",
+ "updated_at": "2026-12-14T16:33:07+09:00",
  "last_run": {
-  "at": "2026-12-14T14:22:59+09:00",
+  "at": "2026-12-14T16:33:07+09:00",
   "scanned": {
-   "2026-12-14": 320
+   "2026-12-14": 616
   },
-  "matched": 8,
-  "new": 3,
+  "matched": 13,
+  "new": 5,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-14T16:33:07+09:00",
+   "scanned": {
+    "2026-12-14": 616
+   },
+   "matched": 13,
+   "new": 5,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-14T14:22:59+09:00",
    "scanned": {
@@ -294,19 +304,84 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-12-12 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-12-12T22:09:29+09:00",
-   "scanned": {
-    "2026-12-12": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261214000897",
+   "date": "2026-12-14",
+   "time": "16:31",
+   "market_label": "유가증권",
+   "company_code": "46085",
+   "company": "동국씨엠",
+   "title": "주주총회소집결의",
+   "submitter": "동국씨엠",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000897",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주주총회소집결의",
+   "first_seen": "2026-12-14T16:33:07+09:00"
+  },
+  {
+   "acptno": "20261214000841",
+   "date": "2026-12-14",
+   "time": "16:18",
+   "market_label": "유가증권",
+   "company_code": "04781",
+   "company": "한국항공우주",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한국항공우주산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000841",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-14T16:33:07+09:00"
+  },
+  {
+   "acptno": "20261214000757",
+   "date": "2026-12-14",
+   "time": "15:56",
+   "market_label": "유가증권",
+   "company_code": "02380",
+   "company": "인지컨트롤스",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "인지컨트롤스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000757",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-14T16:33:07+09:00"
+  },
+  {
+   "acptno": "20261214000716",
+   "date": "2026-12-14",
+   "time": "15:38",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000716",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-14T16:33:07+09:00"
+  },
+  {
+   "acptno": "20261214000609",
+   "date": "2026-12-14",
+   "time": "15:04",
+   "market_label": "유가증권",
+   "company_code": "00402",
+   "company": "현대제철",
+   "title": "중대재해 발생",
+   "submitter": "현대제철",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261214000609",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "중대재해 발생",
+   "first_seen": "2026-12-14T16:33:07+09:00"
+  },
   {
    "acptno": "20261214000448",
    "date": "2026-12-14",
