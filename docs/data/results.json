@@ -1,17 +1,27 @@
 {
  "date": "2026-12-15",
- "updated_at": "2026-12-15T17:38:30+09:00",
+ "updated_at": "2026-12-15T19:41:26+09:00",
  "last_run": {
-  "at": "2026-12-15T17:38:30+09:00",
+  "at": "2026-12-15T19:41:26+09:00",
   "scanned": {
-   "2026-12-15": 1277
+   "2026-12-15": 1326
   },
-  "matched": 36,
-  "new": 29,
+  "matched": 41,
+  "new": 5,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-15T19:41:26+09:00",
+   "scanned": {
+    "2026-12-15": 1326
+   },
+   "matched": 41,
+   "new": 5,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-15T17:38:30+09:00",
    "scanned": {
@@ -300,17 +310,84 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-13T20:16:17+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-13 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261215001799",
+   "date": "2026-12-15",
+   "time": "17:56",
+   "market_label": "유가증권",
+   "company_code": "00202",
+   "company": "코오롱",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "코오롱",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215001799",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-15T19:41:26+09:00"
+  },
+  {
+   "acptno": "20261215001752",
+   "date": "2026-12-15",
+   "time": "17:54",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215001752",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-15T19:41:26+09:00"
+  },
+  {
+   "acptno": "20261215001716",
+   "date": "2026-12-15",
+   "time": "17:45",
+   "market_label": "유가증권",
+   "company_code": "03473",
+   "company": "SK",
+   "title": "[정정]주식 소각 결정",
+   "submitter": "SK",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215001716",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식 소각 결정",
+   "first_seen": "2026-12-15T19:41:26+09:00"
+  },
+  {
+   "acptno": "20261215001706",
+   "date": "2026-12-15",
+   "time": "17:42",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "타법인주식및출자증권취득결정(자율공시)",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215001706",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-15T19:41:26+09:00"
+  },
+  {
+   "acptno": "20261215001699",
+   "date": "2026-12-15",
+   "time": "17:39",
+   "market_label": "유가증권",
+   "company_code": "00232",
+   "company": "한진",
+   "title": "타인에대한담보제공결정",
+   "submitter": "한진",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215001699",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한담보제공결정",
+   "first_seen": "2026-12-15T19:41:26+09:00"
+  },
   {
    "acptno": "20261215001697",
    "date": "2026-12-15",
