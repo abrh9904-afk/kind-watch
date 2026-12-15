@@ -1,17 +1,27 @@
 {
  "date": "2026-12-15",
- "updated_at": "2026-12-15T13:34:23+09:00",
+ "updated_at": "2026-12-15T15:17:24+09:00",
  "last_run": {
-  "at": "2026-12-15T13:34:23+09:00",
+  "at": "2026-12-15T15:17:24+09:00",
   "scanned": {
-   "2026-12-15": 383
+   "2026-12-15": 677
   },
-  "matched": 2,
-  "new": 0,
+  "matched": 7,
+  "new": 5,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-15T15:17:24+09:00",
+   "scanned": {
+    "2026-12-15": 677
+   },
+   "matched": 7,
+   "new": 5,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-15T13:34:23+09:00",
    "scanned": {
@@ -298,17 +308,84 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-13T16:54:29+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-13 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261215000880",
+   "date": "2026-12-15",
+   "time": "15:14",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215000880",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-15T15:17:24+09:00"
+  },
+  {
+   "acptno": "20261215000835",
+   "date": "2026-12-15",
+   "time": "15:02",
+   "market_label": "유가증권",
+   "company_code": "00509",
+   "company": "SGC에너지",
+   "title": "타법인주식및출자증권처분결정",
+   "submitter": "SGC에너지",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215000835",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권처분결정",
+   "first_seen": "2026-12-15T15:17:24+09:00"
+  },
+  {
+   "acptno": "20261215000828",
+   "date": "2026-12-15",
+   "time": "15:02",
+   "market_label": "유가증권",
+   "company_code": "00509",
+   "company": "SGC에너지",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "SGC에너지",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215000828",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-15T15:17:24+09:00"
+  },
+  {
+   "acptno": "20261215000804",
+   "date": "2026-12-15",
+   "time": "14:50",
+   "market_label": "유가증권",
+   "company_code": "00509",
+   "company": "SGC에너지",
+   "title": "타인에대한채무보증결정",
+   "submitter": "SGC에너지",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215000804",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-15T15:17:24+09:00"
+  },
+  {
+   "acptno": "20261215000638",
+   "date": "2026-12-15",
+   "time": "14:06",
+   "market_label": "유가증권",
+   "company_code": "19437",
+   "company": "제이에스코퍼레이션",
+   "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "submitter": "제이에스코퍼레이션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261215000638",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "first_seen": "2026-12-15T15:17:24+09:00"
+  },
   {
    "acptno": "20261215000298",
    "date": "2026-12-15",
