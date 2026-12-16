@@ -2,16 +2,22 @@
  "date": "2026-12-16",
  "updated_at": "2026-12-16T15:50:16+09:00",
  "last_run": {
-  "at": "2026-12-16T15:50:16+09:00",
-  "scanned": {
-   "2026-12-16": 912
-  },
-  "matched": 14,
-  "new": 7,
-  "status": "ok",
-  "error": null
+  "at": "2026-12-16T16:55:05+09:00",
+  "scanned": {},
+  "matched": 0,
+  "new": 0,
+  "status": "error",
+  "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
  },
  "runs": [
+  {
+   "at": "2026-12-16T16:55:05+09:00",
+   "scanned": {},
+   "matched": 0,
+   "new": 0,
+   "status": "error",
+   "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  },
   {
    "at": "2026-12-16T15:50:16+09:00",
    "scanned": {
@@ -293,16 +299,6 @@
    },
    "matched": 20,
    "new": 0,
-   "status": "ok",
-   "error": null
-  },
-  {
-   "at": "2026-12-14T18:58:49+09:00",
-   "scanned": {
-    "2026-12-14": 829
-   },
-   "matched": 20,
-   "new": 7,
    "status": "ok",
    "error": null
   }
