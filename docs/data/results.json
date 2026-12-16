@@ -1,15 +1,27 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T11:40:30+09:00",
+ "updated_at": "2026-12-16T13:41:37+09:00",
  "last_run": {
-  "at": "2026-12-16T12:39:26+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-16T13:41:37+09:00",
+  "scanned": {
+   "2026-12-16": 485
+  },
+  "matched": 7,
+  "new": 2,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-16T13:41:37+09:00",
+   "scanned": {
+    "2026-12-16": 485
+   },
+   "matched": 7,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-16T12:39:26+09:00",
    "scanned": {},
@@ -295,19 +307,39 @@
    "new": 3,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-14T12:14:11+09:00",
-   "scanned": {
-    "2026-12-14": 165
-   },
-   "matched": 5,
-   "new": 2,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261216000597",
+   "date": "2026-12-16",
+   "time": "13:06",
+   "market_label": "유가증권",
+   "company_code": "13948",
+   "company": "이마트",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "이마트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000597",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-16T13:41:37+09:00"
+  },
+  {
+   "acptno": "20261216000526",
+   "date": "2026-12-16",
+   "time": "11:41",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000526",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-16T13:41:37+09:00"
+  },
   {
    "acptno": "20261216000469",
    "date": "2026-12-16",
