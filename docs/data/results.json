@@ -1,17 +1,27 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T17:53:06+09:00",
+ "updated_at": "2026-12-16T18:48:57+09:00",
  "last_run": {
-  "at": "2026-12-16T17:53:06+09:00",
+  "at": "2026-12-16T18:48:57+09:00",
   "scanned": {
-   "2026-12-16": 1398
+   "2026-12-16": 1426
   },
-  "matched": 29,
-  "new": 15,
+  "matched": 30,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-16T18:48:57+09:00",
+   "scanned": {
+    "2026-12-16": 1426
+   },
+   "matched": 30,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-16T17:53:06+09:00",
    "scanned": {
@@ -293,19 +303,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-14T22:51:05+09:00",
-   "scanned": {
-    "2026-12-14": 903
-   },
-   "matched": 20,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261216001930",
+   "date": "2026-12-16",
+   "time": "18:10",
+   "market_label": "유가증권",
+   "company_code": "20794",
+   "company": "삼성바이오로직스",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "삼성바이오로직스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001930",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-16T18:48:57+09:00"
+  },
   {
    "acptno": "20261216001896",
    "date": "2026-12-16",
