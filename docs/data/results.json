@@ -1,15 +1,27 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T13:41:37+09:00",
+ "updated_at": "2026-12-16T15:50:16+09:00",
  "last_run": {
-  "at": "2026-12-16T14:39:32+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-16T15:50:16+09:00",
+  "scanned": {
+   "2026-12-16": 912
+  },
+  "matched": 14,
+  "new": 7,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-16T15:50:16+09:00",
+   "scanned": {
+    "2026-12-16": 912
+   },
+   "matched": 14,
+   "new": 7,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-16T14:39:32+09:00",
    "scanned": {},
@@ -293,19 +305,114 @@
    "new": 7,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-14T16:33:07+09:00",
-   "scanned": {
-    "2026-12-14": 616
-   },
-   "matched": 13,
-   "new": 5,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261216001291",
+   "date": "2026-12-16",
+   "time": "15:49",
+   "market_label": "유가증권",
+   "company_code": "17533",
+   "company": "JB금융지주",
+   "title": "현금ㆍ현물 배당 결정(자회사의 주요경영사항)",
+   "submitter": "JB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001291",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물 배당 결정",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216001247",
+   "date": "2026-12-16",
+   "time": "15:48",
+   "market_label": "유가증권",
+   "company_code": "00954",
+   "company": "HD한국조선해양",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "에이치디한국조선해양",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001247",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216001278",
+   "date": "2026-12-16",
+   "time": "15:47",
+   "market_label": "유가증권",
+   "company_code": "17533",
+   "company": "JB금융지주",
+   "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정(자회사의 주요경영사항)",
+   "submitter": "JB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001278",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216001231",
+   "date": "2026-12-16",
+   "time": "15:47",
+   "market_label": "유가증권",
+   "company_code": "00954",
+   "company": "HD한국조선해양",
+   "title": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
+   "submitter": "에이치디한국조선해양",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001231",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216001142",
+   "date": "2026-12-16",
+   "time": "15:44",
+   "market_label": "유가증권",
+   "company_code": "10556",
+   "company": "KB금융",
+   "title": "자기주식취득 신탁계약 해지 결정",
+   "submitter": "KB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001142",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식취득 신탁계약 해지 결정",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216001175",
+   "date": "2026-12-16",
+   "time": "15:41",
+   "market_label": "유가증권",
+   "company_code": "32918",
+   "company": "HD현대중공업",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "에이치디현대중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216001175",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
+  {
+   "acptno": "20261216000915",
+   "date": "2026-12-16",
+   "time": "14:53",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000915",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-16T15:50:16+09:00"
+  },
   {
    "acptno": "20261216000597",
    "date": "2026-12-16",
