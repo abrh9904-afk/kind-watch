@@ -1,17 +1,27 @@
 {
  "date": "2026-12-17",
- "updated_at": "2026-12-17T13:19:46+09:00",
+ "updated_at": "2026-12-17T14:16:09+09:00",
  "last_run": {
-  "at": "2026-12-17T13:19:46+09:00",
+  "at": "2026-12-17T14:16:09+09:00",
   "scanned": {
-   "2026-12-17": 96
+   "2026-12-17": 133
   },
-  "matched": 1,
-  "new": 1,
+  "matched": 4,
+  "new": 3,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-17T14:16:09+09:00",
+   "scanned": {
+    "2026-12-17": 133
+   },
+   "matched": 4,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-17T13:19:46+09:00",
    "scanned": {
@@ -291,17 +301,54 @@
    "new": 2,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-16T12:39:26+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261217000279",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "market_label": "유가증권",
+   "company_code": "19282",
+   "company": "코스맥스",
+   "title": "[정정]타인에대한채무보증결정",
+   "submitter": "코스맥스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000279",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-17T14:16:09+09:00"
+  },
+  {
+   "acptno": "20261217000276",
+   "date": "2026-12-17",
+   "time": "13:56",
+   "market_label": "유가증권",
+   "company_code": "00437",
+   "company": "농심",
+   "title": "주식 소각 결정",
+   "submitter": "농심",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000276",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식 소각 결정",
+   "first_seen": "2026-12-17T14:16:09+09:00"
+  },
+  {
+   "acptno": "20261217000255",
+   "date": "2026-12-17",
+   "time": "13:46",
+   "market_label": "유가증권",
+   "company_code": "00636",
+   "company": "GS건설",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "지에스건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000255",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-17T14:16:09+09:00"
+  },
   {
    "acptno": "20261217000232",
    "date": "2026-12-17",
