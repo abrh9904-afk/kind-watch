@@ -1,17 +1,27 @@
 {
  "date": "2026-12-17",
- "updated_at": "2026-12-17T15:12:23+09:00",
+ "updated_at": "2026-12-17T16:37:01+09:00",
  "last_run": {
-  "at": "2026-12-17T15:12:23+09:00",
+  "at": "2026-12-17T16:37:01+09:00",
   "scanned": {
-   "2026-12-17": 169
+   "2026-12-17": 300
   },
-  "matched": 9,
-  "new": 5,
+  "matched": 18,
+  "new": 9,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-17T16:37:01+09:00",
+   "scanned": {
+    "2026-12-17": 300
+   },
+   "matched": 18,
+   "new": 9,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-17T15:12:23+09:00",
    "scanned": {
@@ -293,17 +303,144 @@
    "new": 7,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-16T14:39:32+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-16 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261217000616",
+   "date": "2026-12-17",
+   "time": "16:34",
+   "market_label": "유가증권",
+   "company_code": "07132",
+   "company": "지역난방공사",
+   "title": "[정정]신규시설투자등",
+   "submitter": "한국지역난방공사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000616",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000613",
+   "date": "2026-12-17",
+   "time": "16:29",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000613",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000543",
+   "date": "2026-12-17",
+   "time": "16:10",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000543",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000540",
+   "date": "2026-12-17",
+   "time": "16:06",
+   "market_label": "유가증권",
+   "company_code": "03657",
+   "company": "NC",
+   "title": "타법인주식및출자증권취득결정",
+   "submitter": "엔씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000540",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000505",
+   "date": "2026-12-17",
+   "time": "16:01",
+   "market_label": "유가증권",
+   "company_code": "01336",
+   "company": "일성건설",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "일성건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000505",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000459",
+   "date": "2026-12-17",
+   "time": "15:58",
+   "market_label": "유가증권",
+   "company_code": "01004",
+   "company": "한국내화",
+   "title": "영업정지",
+   "submitter": "한국내화",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000459",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업정지",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000517",
+   "date": "2026-12-17",
+   "time": "15:53",
+   "market_label": "유가증권",
+   "company_code": "17533",
+   "company": "JB금융지주",
+   "title": "현금ㆍ현물 배당 결정(자회사의 주요경영사항)",
+   "submitter": "JB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000517",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물 배당 결정",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000512",
+   "date": "2026-12-17",
+   "time": "15:52",
+   "market_label": "유가증권",
+   "company_code": "17533",
+   "company": "JB금융지주",
+   "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정(자회사의 주요경영사항)",
+   "submitter": "JB금융지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000512",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
+  {
+   "acptno": "20261217000454",
+   "date": "2026-12-17",
+   "time": "15:50",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261217000454",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-17T16:37:01+09:00"
+  },
   {
    "acptno": "20261217000413",
    "date": "2026-12-17",
