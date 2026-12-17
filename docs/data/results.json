@@ -1,17 +1,27 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18T07:04:53+09:00",
+ "updated_at": "2026-12-18T07:36:14+09:00",
  "last_run": {
-  "at": "2026-12-18T07:04:53+09:00",
+  "at": "2026-12-18T07:36:14+09:00",
   "scanned": {
-   "2026-12-18": 0
+   "2026-12-18": 2
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 1,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-18T07:36:14+09:00",
+   "scanned": {
+    "2026-12-18": 2
+   },
+   "matched": 1,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-18T07:04:53+09:00",
    "scanned": {
@@ -297,17 +307,23 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-12-17 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-12-17T06:34:55+09:00",
-   "scanned": {
-    "2026-12-17": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261218000002",
+   "date": "2026-12-18",
+   "time": "07:30",
+   "market_label": "유가증권",
+   "company_code": "04705",
+   "company": "포스코인터내셔널",
+   "title": "타인에대한채무보증결정",
+   "submitter": "포스코인터내셔널",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000002",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-18T07:36:14+09:00"
+  }
+ ]
 }
