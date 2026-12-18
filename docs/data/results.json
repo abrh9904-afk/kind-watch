@@ -1,17 +1,27 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18T10:49:49+09:00",
+ "updated_at": "2026-12-18T11:42:31+09:00",
  "last_run": {
-  "at": "2026-12-18T10:49:49+09:00",
+  "at": "2026-12-18T11:42:31+09:00",
   "scanned": {
-   "2026-12-18": 62
+   "2026-12-18": 92
   },
-  "matched": 5,
-  "new": 3,
+  "matched": 7,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-18T11:42:31+09:00",
+   "scanned": {
+    "2026-12-18": 92
+   },
+   "matched": 7,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-18T10:49:49+09:00",
    "scanned": {
@@ -299,19 +309,39 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-17T10:49:45+09:00",
-   "scanned": {
-    "2026-12-17": 53
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261218000256",
+   "date": "2026-12-18",
+   "time": "11:01",
+   "market_label": "유가증권",
+   "company_code": "00064",
+   "company": "동아제약",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "동아제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000256",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-18T11:42:31+09:00"
+  },
+  {
+   "acptno": "20261218000255",
+   "date": "2026-12-18",
+   "time": "11:01",
+   "market_label": "유가증권",
+   "company_code": "00064",
+   "company": "동아제약",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "동아제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000255",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-18T11:42:31+09:00"
+  },
   {
    "acptno": "20261218000212",
    "date": "2026-12-18",
