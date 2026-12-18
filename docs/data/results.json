@@ -1,17 +1,27 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18T08:57:14+09:00",
+ "updated_at": "2026-12-18T09:49:41+09:00",
  "last_run": {
-  "at": "2026-12-18T08:57:14+09:00",
+  "at": "2026-12-18T09:49:41+09:00",
   "scanned": {
-   "2026-12-18": 8
+   "2026-12-18": 29
   },
-  "matched": 1,
-  "new": 0,
+  "matched": 2,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-18T09:49:41+09:00",
+   "scanned": {
+    "2026-12-18": 29
+   },
+   "matched": 2,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-18T08:57:14+09:00",
    "scanned": {
@@ -299,19 +309,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-17T08:59:38+09:00",
-   "scanned": {
-    "2026-12-17": 8
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261218000098",
+   "date": "2026-12-18",
+   "time": "09:09",
+   "market_label": "유가증권",
+   "company_code": "03653",
+   "company": "SNT홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "SNT홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000098",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-18T09:49:41+09:00"
+  },
   {
    "acptno": "20261218000002",
    "date": "2026-12-18",
