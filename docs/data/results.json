@@ -1,17 +1,27 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T13:56:06+09:00",
+ "updated_at": "2026-12-21T14:55:59+09:00",
  "last_run": {
-  "at": "2026-12-21T13:56:06+09:00",
+  "at": "2026-12-21T14:55:59+09:00",
   "scanned": {
-   "2026-12-21": 97
+   "2026-12-21": 142
   },
-  "matched": 7,
-  "new": 1,
+  "matched": 9,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-21T14:55:59+09:00",
+   "scanned": {
+    "2026-12-21": 142
+   },
+   "matched": 9,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-21T13:56:06+09:00",
    "scanned": {
@@ -295,17 +305,39 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-20T13:14:41+09:00",
-   "scanned": {},
-   "matched": 0,
-   "new": 0,
-   "status": "error",
-   "error": "KIND 조회 실패 (2026-12-20 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
   }
  ],
  "items": [
+  {
+   "acptno": "20261221000316",
+   "date": "2026-12-21",
+   "time": "14:14",
+   "market_label": "유가증권",
+   "company_code": "00954",
+   "company": "HD한국조선해양",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에이치디한국조선해양",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000316",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-21T14:55:59+09:00"
+  },
+  {
+   "acptno": "20261221000290",
+   "date": "2026-12-21",
+   "time": "14:06",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000290",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-21T14:55:59+09:00"
+  },
   {
    "acptno": "20261221000240",
    "date": "2026-12-21",
