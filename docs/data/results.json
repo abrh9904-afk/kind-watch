@@ -1,15 +1,27 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T08:35:32+09:00",
+ "updated_at": "2026-12-21T10:56:57+09:00",
  "last_run": {
-  "at": "2026-12-21T09:12:57+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-21 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-21T10:56:57+09:00",
+  "scanned": {
+   "2026-12-21": 48
+  },
+  "matched": 4,
+  "new": 3,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-21T10:56:57+09:00",
+   "scanned": {
+    "2026-12-21": 48
+   },
+   "matched": 4,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-21T09:12:57+09:00",
    "scanned": {},
@@ -293,19 +305,54 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-20T09:43:28+09:00",
-   "scanned": {
-    "2026-12-20": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261221000133",
+   "date": "2026-12-21",
+   "time": "09:41",
+   "market_label": "유가증권",
+   "company_code": "01336",
+   "company": "일성건설",
+   "title": "중대재해 발생",
+   "submitter": "일성건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000133",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "중대재해 발생",
+   "first_seen": "2026-12-21T10:56:57+09:00"
+  },
+  {
+   "acptno": "20261221000125",
+   "date": "2026-12-21",
+   "time": "09:25",
+   "market_label": "유가증권",
+   "company_code": "01012",
+   "company": "엘에스일렉트릭",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "엘에스일렉트릭",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000125",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-21T10:56:57+09:00"
+  },
+  {
+   "acptno": "20261221000110",
+   "date": "2026-12-21",
+   "time": "09:24",
+   "market_label": "유가증권",
+   "company_code": "01193",
+   "company": "신성이엔지",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "신성이엔지",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000110",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-21T10:56:57+09:00"
+  },
   {
    "acptno": "20261221000002",
    "date": "2026-12-21",
