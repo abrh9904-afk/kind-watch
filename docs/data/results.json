@@ -1,17 +1,27 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T14:55:59+09:00",
+ "updated_at": "2026-12-21T16:13:57+09:00",
  "last_run": {
-  "at": "2026-12-21T14:55:59+09:00",
+  "at": "2026-12-21T16:13:57+09:00",
   "scanned": {
-   "2026-12-21": 142
+   "2026-12-21": 257
   },
-  "matched": 9,
-  "new": 2,
+  "matched": 17,
+  "new": 8,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-21T16:13:57+09:00",
+   "scanned": {
+    "2026-12-21": 257
+   },
+   "matched": 17,
+   "new": 8,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-21T14:55:59+09:00",
    "scanned": {
@@ -295,19 +305,129 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-12-20 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-12-20T14:08:54+09:00",
-   "scanned": {
-    "2026-12-20": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261221000486",
+   "date": "2026-12-21",
+   "time": "16:06",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000486",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000484",
+   "date": "2026-12-21",
+   "time": "15:53",
+   "market_label": "유가증권",
+   "company_code": "04266",
+   "company": "한화오션",
+   "title": "자기주식 처분 결정",
+   "submitter": "한화오션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000484",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000462",
+   "date": "2026-12-21",
+   "time": "15:46",
+   "market_label": "유가증권",
+   "company_code": "00499",
+   "company": "롯데지주",
+   "title": "[정정]신규시설투자등(자회사의 주요경영사항)",
+   "submitter": "롯데지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000462",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000452",
+   "date": "2026-12-21",
+   "time": "15:36",
+   "market_label": "유가증권",
+   "company_code": "08274",
+   "company": "한화엔진",
+   "title": "[정정]신규시설투자등",
+   "submitter": "한화엔진",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000452",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000445",
+   "date": "2026-12-21",
+   "time": "15:33",
+   "market_label": "유가증권",
+   "company_code": "00499",
+   "company": "롯데지주",
+   "title": "[정정]신규시설투자등(자회사의 주요경영사항)",
+   "submitter": "롯데지주",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000445",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000428",
+   "date": "2026-12-21",
+   "time": "15:33",
+   "market_label": "유가증권",
+   "company_code": "00072",
+   "company": "현대건설",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "현대건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000428",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000414",
+   "date": "2026-12-21",
+   "time": "15:19",
+   "market_label": "유가증권",
+   "company_code": "01263",
+   "company": "HDC",
+   "title": "투자판단 관련 주요경영사항(자회사의 주요경영사항)",
+   "submitter": "에이치디씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000414",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
+  {
+   "acptno": "20261221000386",
+   "date": "2026-12-21",
+   "time": "15:09",
+   "market_label": "유가증권",
+   "company_code": "29487",
+   "company": "IPARK현대산업개발",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "아이파크현대산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261221000386",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-21T16:13:57+09:00"
+  },
   {
    "acptno": "20261221000316",
    "date": "2026-12-21",
