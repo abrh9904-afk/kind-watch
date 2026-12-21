@@ -1,17 +1,27 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T07:12:41+09:00",
+ "updated_at": "2026-12-22T08:08:58+09:00",
  "last_run": {
-  "at": "2026-12-22T07:12:41+09:00",
+  "at": "2026-12-22T08:08:58+09:00",
   "scanned": {
-   "2026-12-22": 0
+   "2026-12-22": 6
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 2,
+  "new": 2,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-22T08:08:58+09:00",
+   "scanned": {
+    "2026-12-22": 6
+   },
+   "matched": 2,
+   "new": 2,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-22T07:12:41+09:00",
    "scanned": {
@@ -299,17 +309,38 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-21T02:26:35+09:00",
-   "scanned": {
-    "2026-12-21": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261222000003",
+   "date": "2026-12-22",
+   "time": "07:38",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000003",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T08:08:58+09:00"
+  },
+  {
+   "acptno": "20261222000002",
+   "date": "2026-12-22",
+   "time": "07:37",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000002",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T08:08:58+09:00"
+  }
+ ]
 }
