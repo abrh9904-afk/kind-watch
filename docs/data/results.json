@@ -1,15 +1,27 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T09:52:31+09:00",
+ "updated_at": "2026-12-22T11:48:20+09:00",
  "last_run": {
-  "at": "2026-12-22T10:58:00+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-22 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-22T11:48:20+09:00",
+  "scanned": {
+   "2026-12-22": 58
+  },
+  "matched": 7,
+  "new": 3,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-22T11:48:20+09:00",
+   "scanned": {
+    "2026-12-22": 58
+   },
+   "matched": 7,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-22T10:58:00+09:00",
    "scanned": {},
@@ -295,19 +307,54 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-21T05:48:35+09:00",
-   "scanned": {
-    "2026-12-21": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261222000207",
+   "date": "2026-12-22",
+   "time": "11:45",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000207",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T11:48:20+09:00"
+  },
+  {
+   "acptno": "20261222000178",
+   "date": "2026-12-22",
+   "time": "11:19",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000178",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T11:48:20+09:00"
+  },
+  {
+   "acptno": "20261222000143",
+   "date": "2026-12-22",
+   "time": "10:34",
+   "market_label": "유가증권",
+   "company_code": "00144",
+   "company": "대한전선",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "대한전선",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000143",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-22T11:48:20+09:00"
+  },
   {
    "acptno": "20261222000058",
    "date": "2026-12-22",
