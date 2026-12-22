@@ -1,17 +1,27 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T09:02:25+09:00",
+ "updated_at": "2026-12-22T09:52:31+09:00",
  "last_run": {
-  "at": "2026-12-22T09:02:25+09:00",
+  "at": "2026-12-22T09:52:31+09:00",
   "scanned": {
-   "2026-12-22": 10
+   "2026-12-22": 17
   },
-  "matched": 3,
+  "matched": 4,
   "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-22T09:52:31+09:00",
+   "scanned": {
+    "2026-12-22": 17
+   },
+   "matched": 4,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-22T09:02:25+09:00",
    "scanned": {
@@ -299,19 +309,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-21T04:16:09+09:00",
-   "scanned": {
-    "2026-12-21": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261222000058",
+   "date": "2026-12-22",
+   "time": "09:18",
+   "market_label": "유가증권",
+   "company_code": "33626",
+   "company": "두산퓨얼셀",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "두산퓨얼셀",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000058",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T09:52:31+09:00"
+  },
   {
    "acptno": "20261222000055",
    "date": "2026-12-22",
