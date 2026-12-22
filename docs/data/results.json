@@ -1,17 +1,27 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T17:50:09+09:00",
+ "updated_at": "2026-12-22T18:47:33+09:00",
  "last_run": {
-  "at": "2026-12-22T17:50:09+09:00",
+  "at": "2026-12-22T18:47:33+09:00",
   "scanned": {
-   "2026-12-22": 484
+   "2026-12-22": 506
   },
-  "matched": 34,
-  "new": 17,
+  "matched": 38,
+  "new": 4,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-22T18:47:33+09:00",
+   "scanned": {
+    "2026-12-22": 506
+   },
+   "matched": 38,
+   "new": 4,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-22T17:50:09+09:00",
    "scanned": {
@@ -297,19 +307,69 @@
    "new": 1,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-21T12:51:48+09:00",
-   "scanned": {
-    "2026-12-21": 70
-   },
-   "matched": 6,
-   "new": 2,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261222000950",
+   "date": "2026-12-22",
+   "time": "18:34",
+   "market_label": "유가증권",
+   "company_code": "01263",
+   "company": "HDC",
+   "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
+   "submitter": "에이치디씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000950",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-22T18:47:33+09:00"
+  },
+  {
+   "acptno": "20261222000948",
+   "date": "2026-12-22",
+   "time": "18:33",
+   "market_label": "유가증권",
+   "company_code": "29487",
+   "company": "IPARK현대산업개발",
+   "title": "타인에대한채무보증결정",
+   "submitter": "아이파크현대산업개발",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000948",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-22T18:47:33+09:00"
+  },
+  {
+   "acptno": "20261222000910",
+   "date": "2026-12-22",
+   "time": "17:59",
+   "market_label": "유가증권",
+   "company_code": "00480",
+   "company": "효성",
+   "title": "[정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "효성",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000910",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T18:47:33+09:00"
+  },
+  {
+   "acptno": "20261222000781",
+   "date": "2026-12-22",
+   "time": "17:51",
+   "market_label": "유가증권",
+   "company_code": "29804",
+   "company": "효성중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "효성중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000781",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T18:47:33+09:00"
+  },
   {
    "acptno": "20261222000892",
    "date": "2026-12-22",
