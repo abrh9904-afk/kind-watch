@@ -1,17 +1,27 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T12:45:52+09:00",
+ "updated_at": "2026-12-22T13:47:17+09:00",
  "last_run": {
-  "at": "2026-12-22T12:45:52+09:00",
+  "at": "2026-12-22T13:47:17+09:00",
   "scanned": {
-   "2026-12-22": 67
+   "2026-12-22": 98
   },
-  "matched": 7,
-  "new": 0,
+  "matched": 10,
+  "new": 3,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-22T13:47:17+09:00",
+   "scanned": {
+    "2026-12-22": 98
+   },
+   "matched": 10,
+   "new": 3,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-22T12:45:52+09:00",
    "scanned": {
@@ -297,19 +307,54 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-21T07:41:50+09:00",
-   "scanned": {
-    "2026-12-21": 2
-   },
-   "matched": 1,
-   "new": 1,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261222000262",
+   "date": "2026-12-22",
+   "time": "13:39",
+   "market_label": "유가증권",
+   "company_code": "31740",
+   "company": "자이에스앤디",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "자이에스앤디",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000262",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T13:47:17+09:00"
+  },
+  {
+   "acptno": "20261222000233",
+   "date": "2026-12-22",
+   "time": "13:14",
+   "market_label": "유가증권",
+   "company_code": "10009",
+   "company": "SK오션플랜트",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에스케이오션플랜트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000233",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T13:47:17+09:00"
+  },
+  {
+   "acptno": "20261222000224",
+   "date": "2026-12-22",
+   "time": "12:53",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000224",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-22T13:47:17+09:00"
+  },
   {
    "acptno": "20261222000207",
    "date": "2026-12-22",
