@@ -1,15 +1,27 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T10:41:34+09:00",
+ "updated_at": "2026-12-23T12:46:20+09:00",
  "last_run": {
-  "at": "2026-12-23T11:46:31+09:00",
-  "scanned": {},
-  "matched": 0,
-  "new": 0,
-  "status": "error",
-  "error": "KIND 조회 실패 (2026-12-23 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
+  "at": "2026-12-23T12:46:20+09:00",
+  "scanned": {
+   "2026-12-23": 72
+  },
+  "matched": 3,
+  "new": 1,
+  "status": "ok",
+  "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-23T12:46:20+09:00",
+   "scanned": {
+    "2026-12-23": 72
+   },
+   "matched": 3,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-23T11:46:31+09:00",
    "scanned": {},
@@ -287,19 +299,24 @@
    "new": 1,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T08:08:58+09:00",
-   "scanned": {
-    "2026-12-22": 6
-   },
-   "matched": 2,
-   "new": 2,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261223000150",
+   "date": "2026-12-23",
+   "time": "10:48",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000150",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T12:46:20+09:00"
+  },
   {
    "acptno": "20261223000114",
    "date": "2026-12-23",
