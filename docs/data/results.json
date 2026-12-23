@@ -1,17 +1,27 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T09:07:28+09:00",
+ "updated_at": "2026-12-23T10:41:34+09:00",
  "last_run": {
-  "at": "2026-12-23T09:07:28+09:00",
+  "at": "2026-12-23T10:41:34+09:00",
   "scanned": {
-   "2026-12-23": 7
+   "2026-12-23": 39
   },
-  "matched": 1,
-  "new": 0,
+  "matched": 2,
+  "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-23T10:41:34+09:00",
+   "scanned": {
+    "2026-12-23": 39
+   },
+   "matched": 2,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-23T09:07:28+09:00",
    "scanned": {
@@ -291,19 +301,24 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T06:16:03+09:00",
-   "scanned": {
-    "2026-12-22": 0
-   },
-   "matched": 0,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261223000114",
+   "date": "2026-12-23",
+   "time": "09:45",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000114",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T10:41:34+09:00"
+  },
   {
    "acptno": "20261223000003",
    "date": "2026-12-23",
