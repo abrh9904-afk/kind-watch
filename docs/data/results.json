@@ -1,17 +1,27 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T15:55:32+09:00",
+ "updated_at": "2026-12-23T17:00:34+09:00",
  "last_run": {
-  "at": "2026-12-23T15:55:32+09:00",
+  "at": "2026-12-23T17:00:34+09:00",
   "scanned": {
-   "2026-12-23": 232
+   "2026-12-23": 379
   },
-  "matched": 13,
-  "new": 6,
+  "matched": 23,
+  "new": 10,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-23T17:00:34+09:00",
+   "scanned": {
+    "2026-12-23": 379
+   },
+   "matched": 23,
+   "new": 10,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-23T15:55:32+09:00",
    "scanned": {
@@ -291,19 +301,159 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T11:48:20+09:00",
-   "scanned": {
-    "2026-12-22": 58
-   },
-   "matched": 7,
-   "new": 3,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261223000735",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "market_label": "유가증권",
+   "company_code": "00941",
+   "company": "태영건설",
+   "title": "유상증자결정",
+   "submitter": "태영건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000735",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "유상증자결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000729",
+   "date": "2026-12-23",
+   "time": "16:55",
+   "market_label": "유가증권",
+   "company_code": "00983",
+   "company": "한화솔루션",
+   "title": "자기주식 처분 결정",
+   "submitter": "한화솔루션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000729",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000669",
+   "date": "2026-12-23",
+   "time": "16:42",
+   "market_label": "유가증권",
+   "company_code": "30244",
+   "company": "SK바이오사이언스",
+   "title": "투자판단 관련 주요경영사항(COVID19 백신 스카이코비원(GBP510)의 국내 품목허가 취하 결정)",
+   "submitter": "에스케이바이오사이언스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000669",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000658",
+   "date": "2026-12-23",
+   "time": "16:26",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "타인에대한채무보증결정",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000658",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타인에대한채무보증결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000588",
+   "date": "2026-12-23",
+   "time": "16:24",
+   "market_label": "유가증권",
+   "company_code": "03402",
+   "company": "두산에너빌리티",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "두산에너빌리티",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000588",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000615",
+   "date": "2026-12-23",
+   "time": "16:22",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "자기주식 처분 결정",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000615",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "자기주식 처분 결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000550",
+   "date": "2026-12-23",
+   "time": "16:19",
+   "market_label": "유가증권",
+   "company_code": "03402",
+   "company": "두산에너빌리티",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "두산에너빌리티",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000550",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000562",
+   "date": "2026-12-23",
+   "time": "16:12",
+   "market_label": "유가증권",
+   "company_code": "03473",
+   "company": "SK",
+   "title": "[정정]주식교환ㆍ이전 결정",
+   "submitter": "SK",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000562",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "주식교환ㆍ이전 결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000541",
+   "date": "2026-12-23",
+   "time": "16:03",
+   "market_label": "유가증권",
+   "company_code": "04266",
+   "company": "한화오션",
+   "title": "[정정]전환사채권발행결정",
+   "submitter": "한화오션",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000541",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "전환사채권발행결정",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
+  {
+   "acptno": "20261223000536",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "market_label": "유가증권",
+   "company_code": "10009",
+   "company": "SK오션플랜트",
+   "title": "[정정]신규시설투자등",
+   "submitter": "에스케이오션플랜트",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000536",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "신규시설투자등",
+   "first_seen": "2026-12-23T17:00:34+09:00"
+  },
   {
    "acptno": "20261223000487",
    "date": "2026-12-23",
