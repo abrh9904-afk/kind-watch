@@ -1,17 +1,27 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T17:00:34+09:00",
+ "updated_at": "2026-12-23T17:51:04+09:00",
  "last_run": {
-  "at": "2026-12-23T17:00:34+09:00",
+  "at": "2026-12-23T17:51:04+09:00",
   "scanned": {
-   "2026-12-23": 379
+   "2026-12-23": 473
   },
-  "matched": 23,
-  "new": 10,
+  "matched": 32,
+  "new": 9,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-23T17:51:04+09:00",
+   "scanned": {
+    "2026-12-23": 473
+   },
+   "matched": 32,
+   "new": 9,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-23T17:00:34+09:00",
    "scanned": {
@@ -291,19 +301,144 @@
    "new": 3,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T12:45:52+09:00",
-   "scanned": {
-    "2026-12-22": 67
-   },
-   "matched": 7,
-   "new": 0,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261223000827",
+   "date": "2026-12-23",
+   "time": "17:31",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000827",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000823",
+   "date": "2026-12-23",
+   "time": "17:24",
+   "market_label": "유가증권",
+   "company_code": "00202",
+   "company": "코오롱",
+   "title": "[정정]유형자산 처분결정(자회사의 주요경영사항)",
+   "submitter": "코오롱",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000823",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "유형자산 처분결정",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000822",
+   "date": "2026-12-23",
+   "time": "17:21",
+   "market_label": "유가증권",
+   "company_code": "00307",
+   "company": "코오롱글로벌",
+   "title": "[정정]유형자산 처분결정",
+   "submitter": "코오롱글로벌",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000822",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "유형자산 처분결정",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000778",
+   "date": "2026-12-23",
+   "time": "17:17",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000778",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000777",
+   "date": "2026-12-23",
+   "time": "17:13",
+   "market_label": "유가증권",
+   "company_code": "02359",
+   "company": "다우기술",
+   "title": "[정정]타법인주식및출자증권취득결정",
+   "submitter": "다우기술",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000777",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "타법인주식및출자증권취득결정",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000772",
+   "date": "2026-12-23",
+   "time": "17:11",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000772",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000750",
+   "date": "2026-12-23",
+   "time": "17:07",
+   "market_label": "유가증권",
+   "company_code": "09723",
+   "company": "HJ중공업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "에이치제이중공업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000750",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000760",
+   "date": "2026-12-23",
+   "time": "17:06",
+   "market_label": "유가증권",
+   "company_code": "03459",
+   "company": "인천도시가스",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "인천도시가스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000760",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
+  {
+   "acptno": "20261223000731",
+   "date": "2026-12-23",
+   "time": "17:05",
+   "market_label": "유가증권",
+   "company_code": "01245",
+   "company": "한화에어로스페이스",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한화에어로스페이스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000731",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T17:51:04+09:00"
+  },
   {
    "acptno": "20261223000735",
    "date": "2026-12-23",
