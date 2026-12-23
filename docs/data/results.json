@@ -1,17 +1,27 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T12:46:20+09:00",
+ "updated_at": "2026-12-23T13:49:30+09:00",
  "last_run": {
-  "at": "2026-12-23T12:46:20+09:00",
+  "at": "2026-12-23T13:49:30+09:00",
   "scanned": {
-   "2026-12-23": 72
+   "2026-12-23": 111
   },
-  "matched": 3,
+  "matched": 4,
   "new": 1,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-23T13:49:30+09:00",
+   "scanned": {
+    "2026-12-23": 111
+   },
+   "matched": 4,
+   "new": 1,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-23T12:46:20+09:00",
    "scanned": {
@@ -289,19 +299,24 @@
    "new": 1,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T09:02:25+09:00",
-   "scanned": {
-    "2026-12-22": 10
-   },
-   "matched": 3,
-   "new": 1,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261223000276",
+   "date": "2026-12-23",
+   "time": "13:43",
+   "market_label": "유가증권",
+   "company_code": "08274",
+   "company": "한화엔진",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "한화엔진",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000276",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-23T13:49:30+09:00"
+  },
   {
    "acptno": "20261223000150",
    "date": "2026-12-23",
