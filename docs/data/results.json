@@ -1,17 +1,27 @@
 {
  "date": "2026-12-24",
- "updated_at": "2026-12-24T08:41:05+09:00",
+ "updated_at": "2026-12-24T14:40:16+09:00",
  "last_run": {
-  "at": "2026-12-24T08:41:05+09:00",
+  "at": "2026-12-24T14:40:16+09:00",
   "scanned": {
-   "2026-12-24": 5
+   "2026-12-24": 154
   },
-  "matched": 3,
-  "new": 3,
+  "matched": 16,
+  "new": 13,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-24T14:40:16+09:00",
+   "scanned": {
+    "2026-12-24": 154
+   },
+   "matched": 16,
+   "new": 13,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-24T08:41:05+09:00",
    "scanned": {
@@ -293,19 +303,204 @@
    "new": 0,
    "status": "ok",
    "error": null
-  },
-  {
-   "at": "2026-12-22T18:47:33+09:00",
-   "scanned": {
-    "2026-12-22": 506
-   },
-   "matched": 38,
-   "new": 4,
-   "status": "ok",
-   "error": null
   }
  ],
  "items": [
+  {
+   "acptno": "20261224000323",
+   "date": "2026-12-24",
+   "time": "14:29",
+   "market_label": "유가증권",
+   "company_code": "08274",
+   "company": "한화엔진",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "한화엔진",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000323",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000305",
+   "date": "2026-12-24",
+   "time": "14:25",
+   "market_label": "유가증권",
+   "company_code": "33626",
+   "company": "두산퓨얼셀",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "두산퓨얼셀",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000305",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000267",
+   "date": "2026-12-24",
+   "time": "14:05",
+   "market_label": "유가증권",
+   "company_code": "00636",
+   "company": "GS건설",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "지에스건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000267",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000192",
+   "date": "2026-12-24",
+   "time": "11:45",
+   "market_label": "유가증권",
+   "company_code": "06098",
+   "company": "HL홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "에이치엘홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000192",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000191",
+   "date": "2026-12-24",
+   "time": "11:45",
+   "market_label": "유가증권",
+   "company_code": "00496",
+   "company": "한신공영",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "한신공영",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000191",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000189",
+   "date": "2026-12-24",
+   "time": "11:45",
+   "market_label": "유가증권",
+   "company_code": "07132",
+   "company": "지역난방공사",
+   "title": "영업(잠정)실적(공정공시)",
+   "submitter": "한국지역난방공사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000189",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "영업(잠정)실적(공정공시)",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000151",
+   "date": "2026-12-24",
+   "time": "11:11",
+   "market_label": "유가증권",
+   "company_code": "00064",
+   "company": "동아제약",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "동아제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000151",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000137",
+   "date": "2026-12-24",
+   "time": "11:05",
+   "market_label": "유가증권",
+   "company_code": "01336",
+   "company": "일성건설",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "일성건설",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000137",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000111",
+   "date": "2026-12-24",
+   "time": "10:36",
+   "market_label": "유가증권",
+   "company_code": "01358",
+   "company": "계룡건설산업",
+   "title": "[정정]단일판매ㆍ공급계약체결",
+   "submitter": "계룡건설산업",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000111",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000107",
+   "date": "2026-12-24",
+   "time": "10:35",
+   "market_label": "유가증권",
+   "company_code": "00021",
+   "company": "DL",
+   "title": "투자판단 관련 주요경영사항(자회사의 주요경영사항)",
+   "submitter": "디엘",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000107",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000094",
+   "date": "2026-12-24",
+   "time": "10:19",
+   "market_label": "유가증권",
+   "company_code": "37550",
+   "company": "DL이앤씨",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "디엘이앤씨",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000094",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000067",
+   "date": "2026-12-24",
+   "time": "09:40",
+   "market_label": "유가증권",
+   "company_code": "00322",
+   "company": "대원제약",
+   "title": "투자판단 관련 주요경영사항(파도원정(DW4421) 식품의약품안전처 국내 품목허가 신청)",
+   "submitter": "대원제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000067",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
+  {
+   "acptno": "20261224000065",
+   "date": "2026-12-24",
+   "time": "09:39",
+   "market_label": "유가증권",
+   "company_code": "24942",
+   "company": "일동제약",
+   "title": "투자판단 관련 주요경영사항",
+   "submitter": "일동제약",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000065",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "투자판단 관련 주요경영사항",
+   "first_seen": "2026-12-24T14:40:16+09:00"
+  },
   {
    "acptno": "20261224000004",
    "date": "2026-12-24",
