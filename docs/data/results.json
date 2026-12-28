@@ -1,17 +1,27 @@
 {
  "date": "2026-12-28",
- "updated_at": "2026-12-28T07:00:20+09:00",
+ "updated_at": "2026-12-28T10:59:06+09:00",
  "last_run": {
-  "at": "2026-12-28T07:00:20+09:00",
+  "at": "2026-12-28T10:59:06+09:00",
   "scanned": {
-   "2026-12-28": 0
+   "2026-12-28": 38
   },
-  "matched": 0,
-  "new": 0,
+  "matched": 4,
+  "new": 4,
   "status": "ok",
   "error": null
  },
  "runs": [
+  {
+   "at": "2026-12-28T10:59:06+09:00",
+   "scanned": {
+    "2026-12-28": 38
+   },
+   "matched": 4,
+   "new": 4,
+   "status": "ok",
+   "error": null
+  },
   {
    "at": "2026-12-28T07:00:20+09:00",
    "scanned": {
@@ -289,17 +299,68 @@
    "new": 0,
    "status": "error",
    "error": "KIND 조회 실패 (2026-12-23 1페이지): 403 Client Error: Forbidden for url: https://kind.krx.co.kr/disclosure/todaydisclosure.do"
-  },
-  {
-   "at": "2026-12-23T10:41:34+09:00",
-   "scanned": {
-    "2026-12-23": 39
-   },
-   "matched": 2,
-   "new": 1,
-   "status": "ok",
-   "error": null
   }
  ],
- "items": []
+ "items": [
+  {
+   "acptno": "20261228000041",
+   "date": "2026-12-28",
+   "time": "08:58",
+   "market_label": "유가증권",
+   "company_code": "03653",
+   "company": "SNT홀딩스",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "submitter": "SNT홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261228000041",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-28T10:59:06+09:00"
+  },
+  {
+   "acptno": "20261228000027",
+   "date": "2026-12-28",
+   "time": "08:27",
+   "market_label": "유가증권",
+   "company_code": "06435",
+   "company": "현대로템",
+   "title": "단일판매ㆍ공급계약체결",
+   "submitter": "현대로템",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261228000027",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "단일판매ㆍ공급계약체결",
+   "first_seen": "2026-12-28T10:59:06+09:00"
+  },
+  {
+   "acptno": "20261228000002",
+   "date": "2026-12-28",
+   "time": "07:38",
+   "market_label": "유가증권",
+   "company_code": "00007",
+   "company": "삼양홀딩스",
+   "title": "[정정]벌금등의부과(자회사의 주요경영사항)",
+   "submitter": "삼양홀딩스",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261228000002",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "벌금등의부과",
+   "first_seen": "2026-12-28T10:59:06+09:00"
+  },
+  {
+   "acptno": "20261228000001",
+   "date": "2026-12-28",
+   "time": "07:36",
+   "market_label": "유가증권",
+   "company_code": "14599",
+   "company": "삼양사",
+   "title": "[정정]벌금등의부과",
+   "submitter": "삼양사",
+   "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261228000001",
+   "market": "kospi",
+   "market_name": "코스피",
+   "matched_form": "벌금등의부과",
+   "first_seen": "2026-12-28T10:59:06+09:00"
+  }
+ ]
 }
